@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#f8ebe8;
+
+    overflow-x:hidden;
+
+    font-family:'Poppins',sans-serif;
+
+    padding:40px;
+
+}
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    radial-gradient(circle at top left,#ffd7df,transparent 45%),
+    radial-gradient(circle at bottom right,#ffece7,transparent 45%),
+    linear-gradient(135deg,#fff7f6,#fde9e5,#fffaf9);
+
+    z-index:-1;
+
+}
+
+.contenedor{
+
+    width:900px;
+
+    max-width:100%;
+
+    background:rgba(255,255,255,.85);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:30px;
+
+    padding:60px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.15);
+
+    animation:aparecer 1s;
+
+}
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.icono{
+
+    text-align:center;
+
+    font-size:45px;
+
+    color:#c0566c;
+
+}
+
+h1{
+
+    text-align:center;
+
+    font-size:58px;
+
+    color:#913d4d;
+
+    font-family:'Cormorant Garamond',serif;
+
+    margin-top:10px;
+
+}
+
+.autor{
+
+    text-align:center;
+
+    color:#777;
+
+    margin-top:10px;
+
+}
+
+.linea{
+
+    width:120px;
+
+    height:3px;
+
+    background:linear-gradient(to right,#f3a3b4,#913d4d,#f3a3b4);
+
+    margin:35px auto;
+
+}
+
+.audio{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    margin-bottom:45px;
+
+}
+
+.audio h2{
+
+    text-align:center;
+
+    color:#913d4d;
+
+    margin-bottom:20px;
+
+}
+
+audio{
+
+    width:100%;
+
+}
+
+.poema{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:30px;
+
+    line-height:2.2;
+
+    color:#444;
+
+    text-align:justify;
+
+    white-space:pre-line;
+
+}
+
+.poema p{
+
+    margin-bottom:30px;
+
+}
+
+.poema::first-letter{
+
+    font-size:70px;
+
+    color:#913d4d;
+
+    font-weight:bold;
+
+    float:left;
+
+    line-height:55px;
+
+    padding-right:10px;
+
+}
+
+footer{
+
+    margin-top:50px;
+
+    text-align:center;
+
+    color:#999;
+
+    font-style:italic;
+
+}
+
+@media(max-width:768px){
+
+.contenedor{
+
+padding:30px;
+
+}
+
+h1{
+
+font-size:40px;
+
+}
+
+.poema{
+
+font-size:22px;
+
+}
+
+}
